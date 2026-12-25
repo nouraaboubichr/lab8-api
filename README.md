@@ -95,9 +95,8 @@ composer test
 ```
 
 Les tests utilisent SQLite en mémoire, indépendamment de la base MySQL lab8. Ils couvrent CRUD, 404, 422, filtres, tri, pagination et relations. N'exécuter migrate:fresh que dans un environnement où les données peuvent être perdues.
+<img width="711" height="486" alt="image" src="https://github.com/user-attachments/assets/80f5cb72-06c5-4ce5-b95c-80abce9038a1" />
+<img width="627" height="408" alt="image" src="https://github.com/user-attachments/assets/6905c8c6-47b9-4973-81d1-972970ea4556" />
 
-## Notes
 
-Le dossier vendor et le fichier composer.lock ne sont pas fournis ; Composer téléchargera les dépendances et générera le verrou.
-Le projet est une structure Laravel minimale destinée au lab, sans interface frontend ni authentification, qui n'étaient pas demandées.
-Le code et l'archive ont été préparés sans serveur PHP/Composer dans l'environnement de création ; l'installation des dépendances et les tests doivent donc être exécutés localement.
+
